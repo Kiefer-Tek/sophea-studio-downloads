@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.25",
+  "version": "2026.12.26",
   "files": [
     {
-      "url": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2026.12.25/Sophea-Studio-macOS-2026.12.25-x64.zip",
-      "sha512": "r0+82xLPYEibII5TMsiOXBuxk5yYjfbsEAcLnGu+Uhe+3meso+EUAz9nQwa+T5m8/VhB8q4TFymCKo3nsUmTHg==",
-      "size": 507017182
+      "url": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2026.12.26/Sophea-Studio-macOS-2026.12.26-x64.zip",
+      "sha512": "d2qmeng5oXRxBm6M3bjWSbGCzu8mKWwv8S+JqOBQsv1Uf/x04ZYdlOSQatP8nbYgO1NQqoeLi45FRjHmP/WKqw==",
+      "size": 507020021
     }
   ],
-  "path": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2026.12.25/Sophea-Studio-macOS-2026.12.25-x64.zip",
-  "sha512": "r0+82xLPYEibII5TMsiOXBuxk5yYjfbsEAcLnGu+Uhe+3meso+EUAz9nQwa+T5m8/VhB8q4TFymCKo3nsUmTHg==",
-  "releaseDate": "2026-12-19T23:01:23.133Z"
+  "path": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2026.12.26/Sophea-Studio-macOS-2026.12.26-x64.zip",
+  "sha512": "d2qmeng5oXRxBm6M3bjWSbGCzu8mKWwv8S+JqOBQsv1Uf/x04ZYdlOSQatP8nbYgO1NQqoeLi45FRjHmP/WKqw==",
+  "releaseDate": "2026-12-20T09:39:53.380Z"
 }
