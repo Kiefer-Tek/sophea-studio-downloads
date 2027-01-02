@@ -1,13 +1,13 @@
 {
-  "version": "2027.1.8",
+  "version": "2027.1.9",
   "files": [
     {
-      "url": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2027.1.8/Sophea-Studio-macOS-2027.1.8-arm64.zip",
-      "sha512": "c/0YK3NG6IpMCududoiGtBCKA5dDQz0EPYzcv2DYb0D0zdZ11z77iery1Rp89XUzLIaoB3PYW6lsSQGEatrXtQ==",
-      "size": 488695717
+      "url": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2027.1.9/Sophea-Studio-macOS-2027.1.9-arm64.zip",
+      "sha512": "i9d7j+3T3L9wP7HrIY0AKfM/qL/eh3fDVS5cgC/F8Xd5+jiNDVDMTqmGf6BPH3p92JLozkYqELm4P824zIc/zw==",
+      "size": 488720400
     }
   ],
-  "path": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2027.1.8/Sophea-Studio-macOS-2027.1.8-arm64.zip",
-  "sha512": "c/0YK3NG6IpMCududoiGtBCKA5dDQz0EPYzcv2DYb0D0zdZ11z77iery1Rp89XUzLIaoB3PYW6lsSQGEatrXtQ==",
-  "releaseDate": "2027-01-02T10:34:05.970Z"
+  "path": "https://github.com/Kiefer-Tek/sophea-studio-downloads/releases/download/macos-v2027.1.9/Sophea-Studio-macOS-2027.1.9-arm64.zip",
+  "sha512": "i9d7j+3T3L9wP7HrIY0AKfM/qL/eh3fDVS5cgC/F8Xd5+jiNDVDMTqmGf6BPH3p92JLozkYqELm4P824zIc/zw==",
+  "releaseDate": "2027-01-02T14:54:09.115Z"
 }
